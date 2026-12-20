@@ -1,31 +1,31 @@
-A hardware-based wireless security project built using an ESP32 and two NRF24L01 RF transceiver modules. This project explores 2.4 GHz wireless communication, RF behavior, and interference concepts through hands-on hardware experimentation.
 
-No fancy simulations here — just real hardware, actual testing, and getting into the nitty-gritty of wireless technology.
+#  BLE Jammer
 
-Hardware
+A hardware-based wireless security project built using an **ESP32 and 2 × NRF24L01 modules**. This project explores 2.4 GHz wireless communication, RF behavior, and interference concepts through real-world hardware experimentation.
 
-ESP32 Microcontroller
+No simulations, just actual hardware, testing, and getting hands-on with wireless technology. ⚡
 
-2 × NRF24L01 RF Transceiver Modules
+##  Hardware Used
 
- Project Highlights
+- ESP32 Microcontroller
+- 2 × NRF24L01 RF Transceiver Modules
 
-ESP32-based wireless hardware implementation.
+##  Project Highlights
 
-Dual NRF24L01 module integration.
+- ESP32-based hardware implementation.
+- Dual NRF24L01 module integration.
+- 2.4 GHz RF experimentation.
+- Wireless communication and interference research.
+- Hands-on embedded systems development.
 
-Hands-on 2.4 GHz RF experimentation.
+##  Project Status
 
-Wireless communication and interference research.
+**Completed & Operational** — Built, tested, and currently being used for controlled wireless security experiments.
 
-Practical embedded systems development.
+##  Disclaimer
 
- Project Status
+This project is intended for educational purposes and authorized laboratory research only. RF interference can disrupt legitimate wireless communications. Use only in legally authorized, controlled environments and follow applicable radio regulations.
 
-<escape>✅</escape> Completed and operational. Built, tested, and currently being used for controlled wireless security experiments.
+---
 
- Disclaimer
-
-Developed for educational purposes and authorized laboratory research. RF interference can affect legitimate wireless communications. Use only in legally authorized, controlled environments and comply with applicable radio regulations.
-
-Real hardware. Real experiments. No simulation-only stuff. 
+**Real hardware. Real experiments. No simulation-only stuff.** 🔥
