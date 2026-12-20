@@ -1,97 +1,117 @@
 
-#  BLE Jammer
+# 🔵 BLE Jammer
 
-The ESP32-BlueJammer (Bluetooth jammer, BLE jammer, WiFi jammer, RC jammer) disrupts various devices using an ESP32 and nRF24 modules, causing plenty of noise and sending unnecessary packets (DoS).
+A hardware-based wireless security research project built using an **ESP32 and two nRF24L01 RF transceiver modules**.
 
-It interrupts:
-The whole 2.4GHz broadband! Everything that works on 2.4GHz is being interfered, like:
-audio in speakers being transmitted over bluetooth, microphones on 2.4GHz, smartphone connections, WiFi, RC Drones (etc.), IoT devices, smart gadgets, wireless keyboard & mouse, just anything on 2.4GHz!
+This project focuses on 2.4 GHz wireless communication, RF behavior, and interference research through real hardware experimentation. No simulation-only stuff — everything runs on actual hardware. ⚡
 
-Ideal for controlled disruption and security testing. Based on 2.4GHz communication.
+## ✨ Key Characteristics
 
-It has a big range (over 30Meters+ - may vary on your antenna and hardware setup!) on newest Bluetooth versions with casual 2.4GHz antennas, you can easily increase this as well by taking some simple "bigger" router antennas. An amplifier (2.4GHz) may be a good option too!
-
-Remember that jamming is illegal and should not be used with malicious intent!
-
-No simulations, just actual hardware, testing, and getting hands-on with wireless technology. 
-
-##  Key Characteristics
-Dual nRF24L01 radios (HSPI + VSPI)
-ESP32-based architecture
-Deterministic SPI pin mapping
-Push-button controlled operation
-Modular, hardware-focused firmware design
-Suitable for BLE security research and RF experimentation
-
-## 🧠 System Overview
-The firmware initializes two independent SPI buses on the ESP32 to control two nRF24L01 modules simultaneously.
-A physical push button is used to trigger operational logic, allowing deterministic testing workflows without serial interaction.
-
-This architecture enables:
-
-Parallel RF operations
-Stable timing behavior
-Reduced bus contention
-Clean separation of hardware responsibilities
-
-## 🔧 Hardware Requirements
-
-Microcontroller	ESP32
-RF Module	nRF24L01 × 2
-Input	Push Button
-Power	Stable 3.3V (external regulator recommended)
-
-
-
-## Pin Configuration
-# nRF24L01 – HSPI Bus
- Signal - 	GPIO
- SCK	   -  14
- MISO   - 	12
- MOSI	  -   13
- CS	    -   15
- CE	    -  16
- 
-# nRF24L01 – VSPI Bus
-Signal	-  GPIO
- SCK	  - 18
- MISO  -	19
- MOSI  -	23
- CS	   -  21
- CE	   -  22
-
-# Control Input
-Component	 - GPIO
-Push Button -	33
-
-
-
-## 🧪 Intended Research Use
-
-BLE resilience testing
-RF interference analysis
-Wireless protocol research
-Embedded systems experimentation
-Defensive security validation
-
-
-## 🚫 Ethical & Legal Disclaimer
-
-This firmware must not be used:
-
-In public RF environments
-Against third‑party devices
-In violation of local laws or regulations
-The author assumes no responsibility for misuse.
-
-##  Project Status
-
-**Completed & Operational** — Built, tested, and currently being used for controlled wireless security experiments.
-
-##  Disclaimer
-
-This project is intended for educational purposes and authorized laboratory research only. RF interference can disrupt legitimate wireless communications. Use only in legally authorized, controlled environments and follow applicable radio regulations.
+- Dual **nRF24L01** radios (HSPI + VSPI)
+- ESP32-based architecture
+- Deterministic SPI pin mapping
+- Push-button controlled operation
+- Modular, hardware-focused firmware design
+- Suitable for wireless security research and RF experimentation
 
 ---
 
-**Real hardware. Real experiments. No simulation-only stuff.** 
+## 🧠 System Overview
+
+The firmware initializes **two independent SPI buses** on the ESP32 to control two nRF24L01 modules simultaneously.
+
+A physical push button is used to trigger operational logic, allowing controlled and repeatable testing workflows without requiring serial interaction.
+
+This architecture enables:
+
+- Parallel RF operations
+- Stable timing behavior
+- Reduced bus contention
+- Clean separation of hardware responsibilities
+
+---
+
+## 🔧 Hardware Requirements
+
+| **Component** | **Description** |
+|---|---|
+| Microcontroller | ESP32 |
+| RF Module | nRF24L01 × 2 |
+| Input | Push Button |
+| Power | Stable 3.3V (external regulator recommended) |
+
+---
+
+## 🔌 Pin Configuration
+
+### nRF24L01 – HSPI Bus
+
+| **Signal** | **GPIO** |
+|---|---:|
+| SCK | 14 |
+| MISO | 12 |
+| MOSI | 13 |
+| CS | 15 |
+| CE | 16 |
+
+### nRF24L01 – VSPI Bus
+
+| **Signal** | **GPIO** |
+|---|---:|
+| SCK | 18 |
+| MISO | 19 |
+| MOSI | 23 |
+| CS | 21 |
+| CE | 22 |
+
+### Control Input
+
+| **Component** | **GPIO** |
+|---|---:|
+| Push Button | 33 |
+
+---
+
+## ⚙️ Software Platform
+
+- Arduino framework for ESP32
+- SPI-based RF control
+- Hardware-oriented firmware structure
+- Dual SPI bus communication
+
+---
+
+## 🧪 Intended Research Use
+
+- Wireless resilience testing
+- RF interference analysis
+- Wireless protocol research
+- Embedded systems experimentation
+- Defensive security validation
+
+---
+
+## ⚡ Project Status
+
+**Completed & Operational** ✅
+
+The hardware has been assembled, firmware implemented, and the system tested for hands-on wireless security experimentation.
+
+---
+
+## 🚫 Ethical & Legal Disclaimer
+
+This project is intended strictly for educational purposes and authorized laboratory research.
+
+This firmware must not be used:
+
+- In public RF environments.
+- Against third-party devices or networks.
+- To disrupt legitimate wireless communications.
+- In violation of applicable laws or radio regulations.
+
+The author assumes no responsibility for unauthorized use or misuse of this project. Users are responsible for ensuring compliance with local laws and regulations.
+
+---
+
+**Built with ESP32, dual nRF24L01 modules, and a whole lot of curiosity about wireless security.** 🔥
