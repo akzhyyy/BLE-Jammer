@@ -3,7 +3,7 @@
 
 A hardware-based wireless security project built using an **ESP32 and 2 × NRF24L01 modules**. This project explores 2.4 GHz wireless communication, RF behavior, and interference concepts through real-world hardware experimentation.
 
-No simulations, just actual hardware, testing, and getting hands-on with wireless technology. ⚡
+No simulations, just actual hardware, testing, and getting hands-on with wireless technology. 
 
 ##  Hardware Used
 
@@ -28,4 +28,4 @@ This project is intended for educational purposes and authorized laboratory rese
 
 ---
 
-**Real hardware. Real experiments. No simulation-only stuff.** 🔥
+**Real hardware. Real experiments. No simulation-only stuff.** 
