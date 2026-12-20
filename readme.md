@@ -45,24 +45,24 @@ Power	Stable 3.3V (external regulator recommended)
 
 ## Pin Configuration
 # nRF24L01 – HSPI Bus
- Signal   	GPIO
- SCK	      14
- MISO     	12
- MOSI	      13
- CS	        15
- CE	        16
+ Signal - 	GPIO
+ SCK	   -  14
+ MISO   - 	12
+ MOSI	  -   13
+ CS	    -   15
+ CE	    -  16
  
 # nRF24L01 – VSPI Bus
-Signal	GPIO
- SCK	    18
- MISO   	19
- MOSI   	23
- CS	      21
- CE	      22
+Signal	-  GPIO
+ SCK	  - 18
+ MISO  -	19
+ MOSI  -	23
+ CS	   -  21
+ CE	   -  22
 
 # Control Input
-Component	   GPIO
-Push Button 	33
+Component	 - GPIO
+Push Button -	33
 
 
 
@@ -82,7 +82,7 @@ This firmware must not be used:
 In public RF environments
 Against third‑party devices
 In violation of local laws or regulations
-#The author# assumes no responsibility for misuse.
+The author assumes no responsibility for misuse.
 
 ##  Project Status
 
@@ -95,9 +95,3 @@ This project is intended for educational purposes and authorized laboratory rese
 ---
 
 **Real hardware. Real experiments. No simulation-only stuff.** 
-
----
-
-## Author 
-
-**Akzhyyy**
