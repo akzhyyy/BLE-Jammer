@@ -1,9 +1,9 @@
 
-# 🔵 BLE Jammer
+#  BLE Jammer
 
 A hardware-based wireless security research project built using an **ESP32 and two nRF24L01 RF transceiver modules**.
 
-This project focuses on 2.4 GHz wireless communication, RF behavior, and interference research through real hardware experimentation. No simulation-only stuff — everything runs on actual hardware. ⚡
+This project focuses on 2.4 GHz wireless communication, RF behavior, and interference research through real hardware experimentation. No simulation-only stuff — everything runs on actual hardware. 
 
 ## ✨ Key Characteristics
 
@@ -114,4 +114,4 @@ The author assumes no responsibility for unauthorized use or misuse of this proj
 
 ---
 
-**Built with ESP32, dual nRF24L01 modules, and a whole lot of curiosity about wireless security.** 🔥
+**Built with ESP32, dual nRF24L01 modules, and a whole lot of curiosity about wireless security.** 
